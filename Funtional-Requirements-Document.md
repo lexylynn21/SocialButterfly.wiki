@@ -16,4 +16,4 @@
 |12| A user can be a social butterfly by making new friends with other users | High| friends |
 | 13 | A user can message a user as long as they follow each other | High | None|
 | 14| A user can delete the app |Low |None|
-| 15 A user can install the app| High | None|
+| 15 |A user can install the app| High | None|
