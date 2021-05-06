@@ -13,3 +13,7 @@
 | 9 | A user can delete a post   | High       | None |
 | 10 | A user can add a profile picture     | High       | None | 
 | 11 | A user can add a biography | Low| None |  
+|12| A user can be a social butterfly by making new friends with other users | High| friends |
+| 13 | A user can message a user as long as they follow each other | High | None|
+| 14| A user can delete the app |Low |None|
+| 15 A user can install the app| High | None|
